@@ -1,0 +1,13 @@
+# Unit3-10: Extra - Guess Area Rectangle
+# Author: Leonardo Loya-Malfavon
+
+length = float(input("What is the length? "))
+width = float(input("What is the width? "))
+area_guess = float(input("What is the area? "))
+
+actual_area = round(length * width, 2)
+
+if round(area_guess, 2) == actual_area:
+    print("You got it right!")
+else:
+    print("Wrong! The correct answer was $" + str(actual_area))
